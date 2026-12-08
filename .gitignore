@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/
+*.csv.zip
+KaggleV2-May-2016.csv
+results_quick/

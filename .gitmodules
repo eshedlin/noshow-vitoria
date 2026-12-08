@@ -1,0 +1,3 @@
+[submodule "external/metric-definition-advisor"]
+	path = external/metric-definition-advisor
+	url = https://github.com/eshedlin/metric-definition-advisor.git
